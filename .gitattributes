@@ -1,1 +1,4 @@
 * -text
+# Written by paper/make_*.R, so not counted in the language statistics shown on GitHub:
+paper/tables/*.tex linguist-generated
+paper/supplement/*.tex linguist-generated
