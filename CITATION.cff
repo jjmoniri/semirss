@@ -1,10 +1,15 @@
 cff-version: 1.2.0
-message: "If you use this software or these results, please cite the paper given under preferred-citation (a preprint for now; the journal reference will replace it on publication)."
+message: "If you use this software or these results, please cite the paper: Moniri, S. J. (2026). Semi-parametric location mixtures from ranked set samples: what the sampling design and the ranks contribute. Research Square (preprint). https://doi.org/10.21203/rs.3.rs-11863149/v1"
 title: "semirss: semi-parametric location mixtures from ranked set samples (code and results)"
 type: software
 version: 0.1.0
+date-released: 2026-12-22
 license: MIT
 repository-code: "https://github.com/jjmoniri/semirss"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25546328
+    description: "Archive on Zenodo (all versions)"
 abstract: "R package, simulation scripts and saved results for a study of semi-parametric two-component location mixtures estimated from ranked set samples. The package provides samplers with perfect and imperfect ranking, rank-ignoring and rank-aware EM-type estimators, parametric benchmarks and Monte Carlo summaries."
 keywords:
   - ranked set sampling

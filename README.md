@@ -1,5 +1,7 @@
 # semirss: semi-parametric location mixtures from ranked set samples
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25546328.svg)](https://doi.org/10.5281/zenodo.25546328)
+
 Code and saved results for the paper
 
 > Seyed Jalaleddin Moniri (2026). *Semi-parametric location mixtures from ranked set samples: what
@@ -56,6 +58,10 @@ see `REPRODUCIBILITY.md`. To install the package, see `semirss/README.md`.
 
 If you use this software or these results, please cite the paper above. Citation metadata are in
 `CITATION.cff`.
+
+Every release is archived on Zenodo. To refer to the code itself, use the DOI of the version you
+used (version 0.1.0: <https://doi.org/10.5281/zenodo.25546329>) or the DOI that always points to
+the latest version (<https://doi.org/10.5281/zenodo.25546328>).
 
 ## Licence
 

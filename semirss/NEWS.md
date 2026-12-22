@@ -11,6 +11,8 @@ each is a documented decision or correction.
   public repository, and references to files that are not part of it were removed. One of them
   was in the header line that `inst/sim/benchmark_summary.R` writes, so that line changed in the
   script and in the saved `results/benchmark/benchmark_summary.md`. No numerical result changed.
+- Released as version 0.1.0 on GitHub (tag `v0.1.0`) and archived on Zenodo
+  (<https://doi.org/10.5281/zenodo.25546329>).
 
 **Licence (22 November 2026)**
 - MIT. `DESCRIPTION`: `License: MIT + file LICENSE`; `LICENSE` holds the year and copyright holder; `LICENSE.md` holds the full text (excluded from the built package). No code or numerical result changed. `R CMD check`: Status OK; 39 of 39 tests pass.
