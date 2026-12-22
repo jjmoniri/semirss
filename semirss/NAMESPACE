@@ -1,0 +1,3 @@
+export(error_dist, mixture_sd, rmix_srs, rmix_rss, rmix_rss_bw, dell_clutter_tau, true_alpha,
+       sym_kde, bandwidth, alpha_mstep, init_values, rss_loglik, fit_control,
+       fit_semimix, predict_f, fit_failed, mc_summary, paired_mse_ratio, asymptotic_variances)

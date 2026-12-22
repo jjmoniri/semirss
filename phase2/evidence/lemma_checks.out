@@ -1,0 +1,39 @@
+row sums of alpha: 1 1 1 1 
+
+1. Lemma 3.3 (marginalising the complete-data density over Z, W, V), M = 2
+   largest relative difference over 64 (x, r, h) combinations: 3.78e-15
+
+2. Lemma 3.4, component by component, by numerical integration (imperfect ranking)
+   lhs = sum_r sum_h E[Delta W_j S(X_[r])],  rhs = H(H-1) pi_j E[S(X) F(X - mu_j)]
+   j = 1  (a) lhs 5.22414299 rhs 5.22414299   (b) lhs -0.12891863 rhs -0.12891863
+   j = 2  (a) lhs 4.39936983 rhs 4.39936983   (b) lhs 3.24346670 rhs 3.24346670
+
+3. Lemma 3.4(a) by direct simulation of complete sets (perfect ranking, real latent counts)
+   j = 1  simulated lhs 5.2258   rhs 5.2241
+   j = 2  simulated lhs 4.3968   rhs 4.3994
+
+4. The W and V terms of the location score (thesis eq. 3.52) have equal expectations
+   j = 1  E[W term] -1.25450362   E[V term] -1.25450362   difference 4.4e-16
+   j = 2  E[W term] -2.60855862   E[V term] -2.60855862   difference -4.4e-16
+   so dropping both leaves an unbiased estimating equation: the modified M-step is justified
+   as an estimating-equation argument, not as maximisation of Q.
+
+5. Constant in the mixing-proportion update (thesis eq. 3.51)
+   h = 1: sum over components of (tau + beta + gamma) = 4.000000
+   h = 2: sum over components of (tau + beta + gamma) = 4.000000
+   h = 3: sum over components of (tau + beta + gamma) = 4.000000
+   h = 4: sum over components of (tau + beta + gamma) = 4.000000
+   = H = 4 for every h, and sum_h phi = 1, so the total over the sample is n*H*H:
+   the divisor must be n H^2 (the thesis prints n H^3, which makes the proportions sum to 1/H).
+
+6. Rank information in the component LABELS alone (well-separated components, perfect ranking)
+   Stratum r has P(component 1) = p_r(pi) = P(Bin(H, pi) >= r). This counts only what the labels
+   say about pi and ignores what the position of x within its component says through G(x), so it
+   is NOT a bound on the gain from ranks. The full parametric benchmark is rank_information_bound.R.
+   H = 3, pi = 0.4: n*Var(proportion ignoring ranks) 0.05082 | n*Var(labels + ranks MLE) 0.05044 | ratio 0.993 | n*Var(SRS proportion, n*H units) 0.08000
+   H = 3, pi = 0.2: n*Var(proportion ignoring ranks) 0.03900 | n*Var(labels + ranks MLE) 0.03779 | ratio 0.969 | n*Var(SRS proportion, n*H units) 0.05333
+   H = 5, pi = 0.4: n*Var(proportion ignoring ranks) 0.02406 | n*Var(labels + ranks MLE) 0.02379 | ratio 0.989 | n*Var(SRS proportion, n*H units) 0.04800
+   H = 5, pi = 0.2: n*Var(proportion ignoring ranks) 0.01902 | n*Var(labels + ranks MLE) 0.01846 | ratio 0.971 | n*Var(SRS proportion, n*H units) 0.03200
+   (SRS column: variance of the proportion from n*H independent units, times n.)
+   Correction, 18 Nov 2026: reading these ratios as 'ranks can add only 1-3%' was wrong. With f and
+   alpha known, the full RSS likelihood gains 4-17% for pi and 11-18% for mu at rho = 1 (asymptotic).

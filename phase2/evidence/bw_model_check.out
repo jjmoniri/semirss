@@ -1,0 +1,11 @@
+Data generated from the constant-alpha model, H = 5, n = 18, alpha from Dell-Clutter rho = 0.9 (alpha11 = 0.693), 1000 replicates
+
+method         bias pi1  bias mu1  bias mu2 | MSE ratio vs par_ignore: pi1, mu1, mu2
+par_ignore     0.0003   -0.0015   -0.0006 | 1.000 (0.000)  1.000 (0.000)  1.000 (0.000)
+               (se 0.0014, 0.0026, 0.0022)
+par_oracle     0.0004   -0.0002   -0.0013 | 0.966 (0.014)  0.951 (0.014)  0.916 (0.015)
+               (se 0.0014, 0.0026, 0.0021)
+par_identity   0.0191   -0.0916    0.0933 | 0.917 (0.029)  2.321 (0.101)  2.899 (0.138)
+               (se 0.0012, 0.0028, 0.0022)
+
+Asymptotic variance ratio rank / ignore under this model: pi 0.944, mu1 0.936, mu2 0.929

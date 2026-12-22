@@ -1,0 +1,16 @@
+Package: semirss
+Title: Semi-Parametric Location Mixtures from Ranked Set Samples
+Version: 0.1.0
+Authors@R: person("Seyed Jalaleddin", "Moniri", email = "jjmoniri@gmail.com", role = c("aut", "cre"))
+Description: EM-type estimation of symmetric location mixtures with an unknown component
+    density from simple random samples and from balanced ranked set samples with perfect or
+    imperfect ranking. Includes samplers with concomitant (Dell-Clutter) ranking and with
+    constant-weight misplacement errors, a symmetrised kernel estimate of the component density
+    with its exact distribution function, the M-step for a doubly stochastic misplacement
+    matrix, rank-ignoring and rank-aware estimators, parametric benchmarks, Monte Carlo
+    summaries, and the scripts of the accompanying simulation study.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: stats
+Suggests: parallel, utils

@@ -1,0 +1,58 @@
+Parametric benchmark: f normal with known sigma = 0.5, alpha known, pi = 0.4, mu1 = 0
+MSE ratio = MSE(rank) / MSE(ignore) on the same data sets; < 1 means the ranks help.
+
+H=3 n=30 mu2=3.0 (separation 6 sigma) rho=1.0 (alpha11 1.00) | reps used 1000
+   simulated MSE ratio  pi 0.959 (0.014)  mu1 0.862 (0.018)  mu2 0.877 (0.019)
+   asymptotic variance ratio rank / ignore         pi 0.958  mu1 0.889  mu2 0.889
+   asymptotic variance ratio ignore / SRS (design) pi 0.639  mu1 0.937  mu2 0.847
+
+H=5 n=18 mu2=3.0 (separation 6 sigma) rho=1.0 (alpha11 1.00) | reps used 1000
+   simulated MSE ratio  pi 0.915 (0.016)  mu1 0.856 (0.019)  mu2 0.865 (0.020)
+   asymptotic variance ratio rank / ignore         pi 0.929  mu1 0.862  mu2 0.870
+   asymptotic variance ratio ignore / SRS (design) pi 0.506  mu1 0.844  mu2 0.718
+
+H=5 n=18 mu2=1.5 (separation 3 sigma) rho=1.0 (alpha11 1.00) | reps used 1000
+   simulated MSE ratio  pi 0.844 (0.022)  mu1 0.678 (0.114)  mu2 0.617 (0.156)
+   asymptotic variance ratio rank / ignore         pi 0.862  mu1 0.826  mu2 0.842
+   asymptotic variance ratio ignore / SRS (design) pi 0.662  mu1 0.882  mu2 0.757
+
+H=3 n=30 mu2=1.5 (separation 3 sigma) rho=1.0 (alpha11 1.00) | reps used 1000
+   simulated MSE ratio  pi 0.924 (0.018)  mu1 0.858 (0.022)  mu2 0.845 (0.019)
+   asymptotic variance ratio rank / ignore         pi 0.909  mu1 0.869  mu2 0.870
+   asymptotic variance ratio ignore / SRS (design) pi 0.772  mu1 0.964  mu2 0.883
+
+H=5 n=18 mu2=1.0 (separation 2 sigma) rho=1.0 (alpha11 1.00) | reps used 1000
+   simulated MSE ratio  pi 0.825 (0.027)  mu1 0.692 (0.043)  mu2 0.805 (0.035)
+   asymptotic variance ratio rank / ignore         pi 0.829  mu1 0.817  mu2 0.827
+   asymptotic variance ratio ignore / SRS (design) pi 0.819  mu1 0.919  mu2 0.825
+
+H=3 n=30 mu2=3.0 (separation 6 sigma) rho=0.9 (alpha11 0.78) | reps used 1000
+   simulated MSE ratio  pi 0.990 (0.012)  mu1 1.056 (0.023)  mu2 1.076 (0.024)
+   asymptotic variance ratio rank / ignore         pi 0.962  mu1 0.961  mu2 0.952
+   asymptotic variance ratio ignore / SRS (design) pi 0.813  mu1 0.976  mu2 0.945
+
+H=5 n=18 mu2=3.0 (separation 6 sigma) rho=0.9 (alpha11 0.69) | reps used 1000
+   simulated MSE ratio  pi 0.972 (0.015)  mu1 1.163 (0.030)  mu2 1.119 (0.029)
+   asymptotic variance ratio rank / ignore         pi 0.944  mu1 0.936  mu2 0.929
+   asymptotic variance ratio ignore / SRS (design) pi 0.704  mu1 0.948  mu2 0.912
+
+H=5 n=18 mu2=1.5 (separation 3 sigma) rho=0.9 (alpha11 0.74) | reps used 1000
+   simulated MSE ratio  pi 0.990 (0.018)  mu1 0.967 (0.021)  mu2 0.979 (0.021)
+   asymptotic variance ratio rank / ignore         pi 0.910  mu1 0.922  mu2 0.916
+   asymptotic variance ratio ignore / SRS (design) pi 0.792  mu1 0.960  mu2 0.908
+
+H=3 n=30 mu2=3.0 (separation 6 sigma) rho=0.5 (alpha11 0.54) | reps used 1000
+   simulated MSE ratio  pi 0.964 (0.012)  mu1 0.448 (0.247)  mu2 0.366 (0.233)
+   asymptotic variance ratio rank / ignore         pi 0.985  mu1 0.991  mu2 0.988
+   asymptotic variance ratio ignore / SRS (design) pi 0.951  mu1 0.995  mu2 0.987
+
+H=5 n=18 mu2=3.0 (separation 6 sigma) rho=0.5 (alpha11 0.42) | reps used 1000
+   simulated MSE ratio  pi 0.974 (0.009)  mu1 1.010 (0.011)  mu2 1.022 (0.011)
+   asymptotic variance ratio rank / ignore         pi 0.976  mu1 0.984  mu2 0.981
+   asymptotic variance ratio ignore / SRS (design) pi 0.918  mu1 0.990  mu2 0.980
+
+H=5 n=18 mu2=1.5 (separation 3 sigma) rho=0.5 (alpha11 0.42) | reps used 1000
+   simulated MSE ratio  pi 0.998 (0.013)  mu1 1.182 (0.169)  mu2 1.157 (0.186)
+   asymptotic variance ratio rank / ignore         pi 0.971  mu1 0.985  mu2 0.981
+   asymptotic variance ratio ignore / SRS (design) pi 0.948  mu1 0.994  mu2 0.983
+

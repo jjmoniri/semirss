@@ -1,0 +1,10 @@
+N = 3228  mean 0.6943  sd 0.1414  skewness 0.483 
+BMD is recorded to 2 decimals: 88 distinct values
+
+thesis 'population' values: pi1 0.8646, mu (0.6629, 0.8954), sigma 0.1169
+semi-parametric fit, bandwidth pooled  : status ok, 277 iterations, pi1 0.9382, mu (0.6785, 0.9353), bw 0.0253  [1694 s]
+
+normal mixture EM (equal variances): pi1 0.8647, mu (0.6629, 0.8954), sigma 0.1169, 527 iterations
+BIC: one normal -3451.4 | two normals, equal variance -3531.4  (smaller is better)
+separation / sigma = 1.99; the fitted two-normal density is unimodal for any mixing proportion (separation below 2 sigma)
+EXIT 0

@@ -1,0 +1,41 @@
+﻿PASS  error_dist normal density integrates to one, sd as requested, cdf matches 
+PASS  error_dist normal sampler has the requested sd 
+PASS  error_dist t5 density integrates to one, sd as requested, cdf matches 
+PASS  error_dist t5 sampler has the requested sd 
+PASS  error_dist laplace density integrates to one, sd as requested, cdf matches 
+PASS  error_dist laplace sampler has the requested sd 
+PASS  mixture_sd matches the thesis setting (1.552) 
+PASS  Dell-Clutter noise delivers the labelled correlation (population_sd) 
+PASS  legacy component_sd scaling delivers 0.873 for nominal 0.5 (documents finding F5) 
+PASS  rmix_rss is balanced and, under perfect ranking, judgment rank = true rank 
+PASS  rmix_rss: pooled balanced sample has the mixture as marginal (mean and component share) 
+PASS  true_alpha is doubly stochastic, symmetric, identity under perfect ranking 
+PASS  empirical misplacement frequencies of rmix_rss agree with true_alpha 
+PASS  rmix_rss_bw: balanced, misplacement frequencies match A, marginal is the mixture 
+PASS  sym_kde: density integrates to one, is symmetric; F is its integral, monotone, F(0)=1/2 
+PASS  sym_kde: derivative and upper tail are correct 
+PASS  sym_kde keeps the shape of a matrix argument 
+PASS  bandwidth rules return positive numbers; 'formula' equals (4/(3N))^(1/5) 
+PASS  alpha_mstep returns a doubly stochastic matrix (symmetric and general) 
+PASS  alpha_mstep recovers alpha when the expected counts are n * alpha 
+PASS  alpha_mstep maximises the objective over feasible symmetric perturbations 
+PASS  init_values does not depend on the order of the data 
+PASS  SRS fit converges, proportions sum to one, locations ordered 
+PASS  row-order invariance: permuting the rows leaves every estimate unchanged (srs and rank) 
+PASS  rank information: permuting the ranks changes the rank-aware fit and not the srs fit 
+PASS  estimated alpha is doubly stochastic and symmetric 
+PASS  known f, fixed mu and alpha: the eq. (3.51) update climbs the RSS likelihood to its maximiser 
+PASS  known f, fixed mu, alpha estimated: the observed RSS likelihood never decreases 
+PASS  ml_step with known f and fixed alpha reproduces the parametric RSS maximum likelihood estimate 
+PASS  rss_plugin_negll: analytic gradient matches finite differences (M = 2 and 3) 
+PASS  rss_ll_from agrees with rss_loglik 
+PASS  ml_step: row-order invariant; permuting the ranks changes the locations 
+PASS  ml_step with uniform alpha ignores the ranks (the no-rank control for the likelihood update) 
+PASS  perfect ranking with alpha fixed at identity runs and uses the ranks as true ranks 
+PASS  larger-sample sanity: SRS and rank-aware fits are close to the truth at N = 600 
+PASS  stochastic algorithm: fixed-length run with averaging, and the thesis stopping rule 
+PASS  three components run (M = 3) 
+PASS  asymptotic_variances: uniform alpha makes rank, ignore and SRS coincide; ranks help at alpha = I 
+PASS  mc_summary and paired_mse_ratio 
+
+39 passed, 0 failed

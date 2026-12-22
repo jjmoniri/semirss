@@ -1,0 +1,5 @@
+N = 3228  mean 0.6943  sd 0.1414  skewness 0.483 
+BMD is recorded to 2 decimals: 88 distinct values
+
+thesis 'population' values: pi1 0.8646, mu (0.6629, 0.8954), sigma 0.1169
+semi-parametric fit, bandwidth centred : status ok, 269 iterations, pi1 0.9259, mu (0.6761, 0.9225), bw 0.0225  [1564 s]

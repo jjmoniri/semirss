@@ -1,0 +1,14 @@
+Population N = 3228; corr(BMD, weight) = 0.535
+
+N = 150 (H = 5, n = 30), 200 replicates
+  rss: failed 137/200 | non-failed: bias (-0.0365, -0.0108, 0.0227) RMSE (0.0898, 0.0219, 0.0757)
+  srs: failed 140/200 | non-failed: bias (-0.0506, -0.0129, 0.0223) RMSE (0.1180, 0.0270, 0.0871)
+
+N = 300 (H = 5, n = 60), 200 replicates
+  rss: failed 108/200 | non-failed: bias (-0.0158, -0.0060, 0.0369) RMSE (0.0760, 0.0182, 0.0843)
+  srs: failed 111/200 | non-failed: bias (-0.0068, -0.0037, 0.0372) RMSE (0.0542, 0.0138, 0.0760)
+
+N = 600 (H = 5, n = 120), 200 replicates
+  rss: failed  74/200 | non-failed: bias (0.0153, 0.0026, 0.0463) RMSE (0.0462, 0.0101, 0.0768)
+  srs: failed  66/200 | non-failed: bias (0.0095, 0.0021, 0.0422) RMSE (0.0484, 0.0127, 0.0774)
+EXIT 0

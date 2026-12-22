@@ -1,0 +1,7 @@
+^results$
+^results_.*_log\.txt$
+^tests/last_run\.out$
+^check$
+^.*\.Rcheck$
+^.*\.tar\.gz$
+^LICENSE\.md$

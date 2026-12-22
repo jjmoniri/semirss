@@ -1,0 +1,35 @@
+nhanes1.csv rows: 3240  cols: 5 
+bonedata1.txt rows: 3228 
+
+nhanes1 column ranges (all rows):
+  V1: min 2.00  max 2.00  distinct 1
+  V2: min 50.00  max 90.00  distinct 41
+  V3: min 18.50  max 8888.00  distinct 281
+  V4: min 0.32  max 1.32  distinct 88
+  V5: min 35.10  max 888888.00  distinct 1196
+
+Missing-value codes:
+  V3 == 8888: 12  V5 >= 8000: 11  V4 >= 8: 0 
+  V5-coded rows inside the V3-coded rows: 11 of 11 
+  V5 values on those rows: 888888 
+
+After dropping V3 == 8888 (the step in First_Paper_Code/.Rhistory): 3228 rows
+  x       == V4  in the same row order: TRUE 
+  age     == -V2 in the same row order: TRUE 
+  weight1 == V3  in the same row order: TRUE 
+  weight2 == V5  in the same row order: TRUE 
+
+Is weight1 a body mass index? Implied height = sqrt(weight2 / weight1), metres:
+   0%    1%   25%   50%   75%   99%  100% 
+1.269 1.420 1.541 1.583 1.633 1.743 1.814 
+
+Component label 'com' against BMD thresholds:
+  max x with com 1: 0.88   min x with com 2: 0.89 
+  com == 1 + (x > 0.885) for every row: TRUE 
+  agreement with MAP labels from the thesis normal mixture: 1 
+  smallest x whose MAP label is component 2: 0.89 
+
+Correlations with BMD (x), Pearson:
+  -age 0.493 | weight1 0.474 | weight2 0.535
+
+Does any simple rule give 3,299 rows? nhanes1.csv has 3240 rows in total, all with V1 == 2 and V2 (age) from 50 to 90 

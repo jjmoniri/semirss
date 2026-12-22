@@ -1,0 +1,13 @@
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+prof.out
+
+# R package build and check output
+*.Rcheck/
+*.tar.gz
+
+# operating system files
+.DS_Store
+Thumbs.db
